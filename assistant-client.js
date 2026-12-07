@@ -116,7 +116,7 @@ export function readAction(value) {
       year,
       vin: text(value.vin, 32).toUpperCase(),
       color: text(value.color, 30),
-      condition: text(value.condition, 20) || 'Tokunbo',
+      condition: text(value.condition, 20) || 'Belgium',
       mileage: money(value.mileage) || 0,
       askingPrice: money(value.askingPrice) || 0,
       acquisitionCost: money(value.acquisitionCost) || 0,
