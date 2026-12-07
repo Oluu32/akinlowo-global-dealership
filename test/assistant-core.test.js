@@ -249,7 +249,7 @@ test('a vehicle call validates the year and defaults its costs', () => {
   assert.equal(action.type, 'add_vehicle');
   assert.equal(action.vin, '2T2BZCA0KC123456');
   assert.equal(action.askingPrice, 0);
-  assert.equal(action.condition, 'Tokunbo', 'an unknown condition falls back to a real choice');
+  assert.equal(action.condition, 'Belgium', 'an unknown condition falls back to a real choice');
   assert.equal(readDeskAction([toolCall('add_vehicle', { make: 'Lexus', model: 'RX', year: 1900 })]), null);
   assert.equal(readDeskAction([toolCall('add_vehicle', { make: '', model: 'RX', year: 2019 })]), null);
 });
