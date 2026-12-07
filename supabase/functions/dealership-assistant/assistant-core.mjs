@@ -69,7 +69,7 @@ export function buildSystemPrompt() {
  * writes anything: the desk only saves after the person approves.
  * ------------------------------------------------------------------ */
 export const PAYMENT_METHODS = Object.freeze(['Bank transfer', 'Cash', 'POS', 'Cheque', 'Other']);
-export const VEHICLE_CONDITIONS = Object.freeze(['Tokunbo', 'Nigerian Used', 'Brand New']);
+export const VEHICLE_CONDITIONS = Object.freeze(['Belgium', 'Nigerian Used', 'Brand New']);
 
 export const ASSISTANT_TOOLS = Object.freeze([
   {
